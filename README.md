@@ -157,9 +157,9 @@ python main.py
 
 ## Author
 
-Albert Zaqaryan
+Vardan Eremyan
 
-GitHub: [https://github.com/AlbertZaqaryan](https://github.com/AlbertZaqaryan)
+GitHub: https://github.com/vardaneremyan89-sudo
 
 ## License
 
